@@ -27,6 +27,14 @@
 
 <br>
 
+<a href="https://mrigankad.github.io/nib-icons/assets/film/nib-film.mp4">
+  <img alt="The Nib film: one line turns into a cat, an umbrella, a guitar, a bicycle and a rocket, then the camera pulls back to all 2,196 icons" src="assets/film/nib-film.webp" width="100%">
+</a>
+
+<sub><a href="https://mrigankad.github.io/nib-icons/assets/film/nib-film.mp4">Watch the film with sound</a> (17 seconds)</sub>
+
+<br><br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/preview-dark.svg">
   <img alt="A grid of Nib icons" src="assets/readme/preview-light.svg" width="100%">
